@@ -1,5 +1,7 @@
 # B2C Plugin: Pipeline Visualizer (ASCII)
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
+
 Generate an ASCII preview of SFCC pipeline XML files using the B2C CLI plugin system.
 
 ## Install (local development)
@@ -62,3 +64,9 @@ Options:
 ```bash
 b2c plugins unlink b2c-plugin-pipeline-visualizer
 ```
+
+## Support
+
+If this plugin is useful, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
